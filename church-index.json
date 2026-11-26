@@ -1,11 +1,31 @@
 {
+  "20261122-01": {
+    "departments": ["juniors"],
+    "events": []
+  },
+  "20261121-01": {
+    "departments": ["middle"],
+    "events": ["external-event"]
+  },
   "20261115-01": {
     "departments": ["juniors"],
     "events": []
   },
+  "20261115-02": {
+    "departments": ["middle"],
+    "events": ["christmas-eve"]
+  },
   "20261108-01": {
     "departments": ["juniors"],
     "events": []
+  },
+  "20261108-02": {
+    "departments": ["young-adult"],
+    "events": []
+  },
+  "20261108-03": {
+    "departments": [],
+    "events": ["other-worship"]
   },
   "20261025-01": {
     "departments": ["juniors"],

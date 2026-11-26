@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261122-01",
+    "title": "20261122 소년부 예배",
+    "date": "2026.11.22",
+    "startDate": "2026-11-22",
+    "cover": "covers/2026/20261122-01.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/zXMtRuX1ppukeQUx5",
+    "photoCount": 68,
+    "sites": ["church", "juniors"],
+    "place": null
+  },
+  {
+    "id": "20261121-01",
+    "title": "20261121 중등부 DST 찬양 페스티벌",
+    "date": "2026.11.21",
+    "startDate": "2026-11-21",
+    "cover": "covers/2026/20261121-01.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/Z5wnr3CVVVM2H1mT9",
+    "photoCount": 153,
+    "sites": ["church"],
+    "place": null
+  },
+  {
     "id": "20261115-01",
     "title": "20261115 소년부 예배",
     "date": "2026.11.15",
@@ -11,6 +33,17 @@
     "place": null
   },
   {
+    "id": "20261115-02",
+    "title": "20261115 중등부 성탄연습",
+    "date": "2026.11.15",
+    "startDate": "2026-11-15",
+    "cover": "covers/2026/20261115-02.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/uUhpgNo8swvdj5Yo7",
+    "photoCount": 44,
+    "sites": ["church"],
+    "place": null
+  },
+  {
     "id": "20261108-01",
     "title": "20261108 소년부 예배",
     "date": "2026.11.08",
@@ -19,6 +52,28 @@
     "googlePhotosUrl": "https://photos.app.goo.gl/BfFQJ2H8do7J5PGq6",
     "photoCount": 68,
     "sites": ["church", "juniors"],
+    "place": null
+  },
+  {
+    "id": "20261108-02",
+    "title": "20261108 청년교구 예배",
+    "date": "2026.11.08",
+    "startDate": "2026-11-08",
+    "cover": "covers/2026/20261108-02.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/qvg3yxNu5tkLaTyQ8",
+    "photoCount": 24,
+    "sites": ["church"],
+    "place": null
+  },
+  {
+    "id": "20261108-03",
+    "title": "20261108 학습 입교 세례식",
+    "date": "2026.11.08",
+    "startDate": "2026-11-08",
+    "cover": "covers/2026/20261108-03.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/hZqDiBCfkZ6RxREF9",
+    "photoCount": 38,
+    "sites": ["church"],
     "place": null
   },
   {
