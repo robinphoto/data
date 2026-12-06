@@ -1,5 +1,16 @@
 [
   {
+    "id": "20261206-01",
+    "title": "20261206 소년부 예배",
+    "date": "2026.12.06",
+    "startDate": "2026-12-06",
+    "cover": "covers/2026/20261206-01.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/bPZjtUwjYaQtg7ic8",
+    "photoCount": 85,
+    "sites": ["church", "juniors"],
+    "place": null
+  },
+  {
     "id": "20261129-01",
     "title": "20261129 소년부 예배",
     "date": "2026.11.29",
