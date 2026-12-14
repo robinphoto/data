@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261213-01",
+    "title": "20261213 소년부 예배",
+    "date": "2026.12.13",
+    "startDate": "2026-12-13",
+    "cover": "covers/2026/20261213-01.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/gXru3ZW881CbMGrL8",
+    "photoCount": 103,
+    "sites": ["church", "juniors"],
+    "place": null
+  },
+  {
+    "id": "20261213-02",
+    "title": "20261213 청년교구 예배",
+    "date": "2026.12.13",
+    "startDate": "2026-12-13",
+    "cover": "covers/2026/20261213-02.jpg",
+    "googlePhotosUrl": "https://photos.app.goo.gl/wCfTvevj3osgBSo78",
+    "photoCount": 63,
+    "sites": ["church"],
+    "place": null
+  },
+  {
     "id": "20261206-01",
     "title": "20261206 소년부 예배",
     "date": "2026.12.06",
